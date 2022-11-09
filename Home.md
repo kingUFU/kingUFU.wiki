@@ -1,0 +1,4 @@
+Welcome to the kingUFU wiki!
+kingUFU blockchain with defined symbol...In the holy name of ancient Ahura Mazda, the land of Iran has started working and is trying to provide a new and innovative platform by the beginning of the new year in entering the world of the second generation of cryptocurrencies
+In the first stage: with the public publication of the proof of the solution and the proof of P=NP, it will show that the collectors of this token have and have new solutions in cryptocurrencies.
+Second stage: Practical methods and solutions in the field of concepts of the world of cryptocurrencies for all nations and at all scientific levels
